@@ -1,0 +1,12 @@
+# Core dependencies
+spacy>=3.5.0
+networkx>=3.0
+matplotlib>=3.7.0
+pyvis>=0.3.2
+scipy>=1.10.0
+
+# NOTE: After installing the requirements, download the spaCy language model:
+#   python -m spacy download en_core_web_sm
+#
+# For French texts, use:
+#   python -m spacy download fr_core_news_sm
